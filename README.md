@@ -1,7 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="QA Automation Engineer" width="100%" />
+</p>
 
-# 👋 Hi, I'm Kyrylo Shkarupylo
-
-### Junior QA Automation Engineer
 
 📍 Based in Bulgaria
 
